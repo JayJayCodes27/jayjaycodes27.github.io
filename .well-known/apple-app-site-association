@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["9D7GUNZ82J.com.jaykaycodes.WorkoutBattle"],
+      "components": [{ "/": "/b/*", "comment": "WorkoutBattle one-time invite" }]
+    }]
+  }
+}
