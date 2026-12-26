@@ -6,7 +6,17 @@
 <main>
   <h1>You have been challenged.</h1>
   <p>Open this link on your iPhone or iPad to accept in WorkoutBattle.</p>
+  <p><a id="open" hidden>Open in WorkoutBattle</a></p>
   <p><a href="https://apps.apple.com/app/id6795668691">Get WorkoutBattle</a></p>
   <p>After installing, tap the challenge link again.</p>
 </main>
+<script>
+  // For when the link opens in the browser. Only a well-formed code is passed on.
+  var match = location.pathname.match(/^\/b\/([A-Za-z0-9_-]{22,})\/?$/);
+  if (match) {
+    var open = document.getElementById("open");
+    open.href = "workoutbattle://open/b/" + match[1];
+    open.hidden = false;
+  }
+</script>
 </html>
